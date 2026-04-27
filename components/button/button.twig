@@ -1,0 +1,41 @@
+{#
+/**
+ * @file
+ * Button component — reference example for the starter kit.
+ *
+ * Variables:
+ * - text: Button text.
+ * - url: Optional link URL. If provided, renders an anchor.
+ * - modifier: Optional BEM modifier, e.g. 'secondary'.
+ * - disabled: Boolean. Disables the button when true.
+ *
+ * Note: data-figma-node attribute is used by scripts/verify.js to map
+ * rendered DOM elements back to their Figma node for CSS comparison.
+ * Replace "EXAMPLE:0" with the real node ID when porting from Figma.
+ */
+#}
+
+{% set button_classes = [
+  'button',
+  modifier ? 'button--' ~ modifier
+] %}
+
+{% if url and not disabled %}
+  <a
+    href="{{ url }}"
+    class="{{ button_classes|join(' ') }}"
+    aria-label="{{ text|default('Learn more')|t }}"
+    data-figma-node="EXAMPLE:0"
+  >
+    {{ text|default('Learn more')|t }}
+  </a>
+{% else %}
+  <button
+    class="{{ button_classes|join(' ') }}"
+    type="button"
+    {% if disabled %}disabled aria-disabled="true"{% endif %}
+    data-figma-node="EXAMPLE:0"
+  >
+    {{ text|default('Learn more')|t }}
+  </button>
+{% endif %}

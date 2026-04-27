@@ -1,0 +1,10 @@
+node_modules/
+.env
+.mcp.json
+.figma-cache/
+.DS_Store
+*.log
+
+# Snapshot intermediate files (keep .baseline.png, ignore current/diff)
+snapshots/**/*.current.png
+snapshots/**/*.diff.png

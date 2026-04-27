@@ -1,0 +1,45 @@
+/**
+ * Design tokens
+ *
+ * This is a starter token file with neutral defaults so the example
+ * button component renders out of the box.
+ *
+ * For your real project, replace these by running:
+ *   prompts/01-bootstrap-tokens.md
+ *
+ * That prompt extracts tokens from your Figma file's published variables
+ * and rewrites this file with semantic, project-specific values.
+ */
+
+:root {
+  /* Colors */
+  --color-background-primary: #ffffff;
+  --color-text-primary: #1a1a1a;
+  --color-text-inverse: #ffffff;
+  --color-border-default: #e5e5e5;
+  --color-brand-primary: #2563eb;
+
+  /* Typography */
+  --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-button: 1rem;
+  --font-weight-button: 600;
+  --line-height-button: 1.2;
+
+  /* Spacing */
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+
+  /* Radius */
+  --radius-button: 0.375rem;
+
+  /* Breakpoints */
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1280px;
+  --breakpoint-wide: 1600px;
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+}

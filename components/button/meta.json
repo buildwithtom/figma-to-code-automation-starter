@@ -1,0 +1,13 @@
+{
+  "component": "button",
+  "classification": "primitive",
+  "status": "reference",
+  "nodeId": "EXAMPLE:0",
+  "frameWidth": 1280,
+  "notes": [
+    "Reference component used to demonstrate the folder and file pattern.",
+    "Replace nodeId with the real Figma node ID when porting from a real design.",
+    "Real project values should be bootstrapped from Figma tokens via prompts/01-bootstrap-tokens.md.",
+    "data-figma-node attributes in button.twig must match this nodeId for verification to work."
+  ]
+}

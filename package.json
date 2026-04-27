@@ -1,0 +1,23 @@
+{
+  "name": "figma-to-code-automation-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Drupal/Twig-focused starter kit for AI-assisted Figma-to-code automation.",
+  "scripts": {
+    "init": "node scripts/init.js",
+    "dev": "serve . -l 3001 --no-clipboard",
+    "verify": "node scripts/verify.js",
+    "snapshot": "node scripts/snapshot.js",
+    "cache": "node scripts/cache.js",
+    "cache:list": "node scripts/cache.js list",
+    "cache:clear": "node scripts/cache.js clear",
+    "cache:stale": "node scripts/cache.js stale"
+  },
+  "devDependencies": {
+    "puppeteer": "^22.0.0",
+    "pixelmatch": "^6.0.0",
+    "pngjs": "^7.0.0",
+    "serve": "^14.2.0",
+    "twig": "^1.17.0"
+  }
+}

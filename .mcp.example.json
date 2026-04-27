@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "figma-api": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "figma-developer-mcp",
+        "--stdio"
+      ],
+      "env": {
+        "FIGMA_API_KEY": "REPLACE_WITH_YOUR_FIGMA_PERSONAL_ACCESS_TOKEN"
+      },
+      "disabled": false
+    }
+  }
+}
